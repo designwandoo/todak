@@ -1098,6 +1098,41 @@
       "release": "2027-01-03"
     },
     {
+      "id": "c12",
+      "title": "꼴등!",
+      "panels": [
+        {
+          "scene": "밤 사무실, 전화로 사과하는 엄마",
+          "text": "",
+          "baked": "선생님, 죄송합니다.",
+          "who": "mom",
+          "img": "new/c12-1.jpg"
+        },
+        {
+          "scene": "급하게 운전하는 엄마",
+          "text": "",
+          "baked": "빨리빨리!",
+          "who": "mom",
+          "img": "new/c12-2.jpg"
+        },
+        {
+          "scene": "텅 빈 교실, 문을 보는 콩이와 혼자 노는 완두",
+          "text": "",
+          "baked": "엄마다!",
+          "who": "none",
+          "img": "new/c12-3.jpg"
+        },
+        {
+          "scene": "엄마에게 안긴 콩이, 손가락을 든 완두",
+          "text": "",
+          "baked": "엄마 꼴등!",
+          "who": "sis",
+          "img": "new/c12-4.jpg"
+        }
+      ],
+      "release": "2027-01-10"
+    },
+    {
       "id": "c11",
       "title": "띵동, 산타?",
       "panels": [
